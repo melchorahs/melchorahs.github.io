@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.melchorahs.twa",
+        "sha256_cert_fingerprints": ["89:D4:3F:C6:27:33:7C:0F:20:0F:08:D7:70:BE:A4:F0:3B:B4:8C:92:AA:B3:EE:F6:90:CD:46:91:95:77:E4:A8"]
+      }
+    }]
